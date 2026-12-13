@@ -35,7 +35,7 @@ Management needed a clear picture of revenue drivers, profitability, customer be
 
 ## Dashboard
 
-![Dashboard](dashboard.png)
+![Dashboard](<Meridian-Retail-Dashboard.png.png>)
 
 ## Key findings
 
