@@ -57,4 +57,4 @@ Management needed a clear picture of revenue drivers, profitability, customer be
 ## Files
 
 - [Excel workbook](Cowrywise_Final_Project_Retail_Sales.xlsx)
-- [Dashboard PDF](dashboard.pdf)
+- [Dashboard PDF](<Meridian-Retail-Dashboard.png.pdf>)
